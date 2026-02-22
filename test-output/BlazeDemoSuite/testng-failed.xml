@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [BlazeDemoSuite]">
+  <test thread-count="5" name="All Tests in com.blazedemo.tests(failed)">
+    <classes>
+      <class name="com.blazedemo.tests.TC07SameDepartureAndDestinationCity">
+        <methods>
+          <include name="SameTravelCities"/>
+          <include name="beforeTest"/>
+          <include name="afterTest"/>
+        </methods>
+      </class> <!-- com.blazedemo.tests.TC07SameDepartureAndDestinationCity -->
+      <class name="com.blazedemo.tests.TC05BlankCreditCard_NegativeTest">
+        <methods>
+          <include name="beforeTest"/>
+          <include name="afterTest"/>
+          <include name="BookingWitnBlackCreditCard"/>
+        </methods>
+      </class> <!-- com.blazedemo.tests.TC05BlankCreditCard_NegativeTest -->
+      <class name="com.blazedemo.tests.TC04BookigFlightForMultipleUsers">
+        <methods>
+          <include name="resetPage"/>
+          <include name="beforeTest"/>
+          <include name="flightBookingMultipleUsers" invocation-numbers="0"/>
+          <include name="afterTest"/>
+        </methods>
+      </class> <!-- com.blazedemo.tests.TC04BookigFlightForMultipleUsers -->
+      <class name="com.blazedemo.tests.TC03FlightBooking">
+        <methods>
+          <include name="afterTest"/>
+        </methods>
+      </class> <!-- com.blazedemo.tests.TC03FlightBooking -->
+      <class name="com.blazedemo.tests.TC02SearchFligthWtihValidCities">
+        <methods>
+          <include name="afterTest"/>
+        </methods>
+      </class> <!-- com.blazedemo.tests.TC02SearchFligthWtihValidCities -->
+      <class name="com.blazedemo.tests.TC06InvalidCreditCradNumber_NegTest">
+        <methods>
+          <include name="BookingWithInvalidCreditCard"/>
+          <include name="afterTest"/>
+          <include name="beforeTest"/>
+        </methods>
+      </class> <!-- com.blazedemo.tests.TC06InvalidCreditCradNumber_NegTest -->
+      <class name="com.blazedemo.tests.TC01VerifyHomepageLoadsAndDropdownsVisible">
+        <methods>
+          <include name="afterTest"/>
+        </methods>
+      </class> <!-- com.blazedemo.tests.TC01VerifyHomepageLoadsAndDropdownsVisible -->
+    </classes>
+  </test> <!-- All Tests in com.blazedemo.tests(failed) -->
+  <test thread-count="5" name="Smoke Tests(failed)">
+    <groups>
+      <run>
+        <include name="smoke"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.blazedemo.tests.TC01VerifyHomepageLoadsAndDropdownsVisible">
+        <methods>
+          <include name="HomePageVerify"/>
+        </methods>
+      </class> <!-- com.blazedemo.tests.TC01VerifyHomepageLoadsAndDropdownsVisible -->
+    </classes>
+  </test> <!-- Smoke Tests(failed) -->
+  <test thread-count="5" name="Functional Tests(failed)">
+    <groups>
+      <run>
+        <include name="functional"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.blazedemo.tests.TC03FlightBooking">
+        <methods>
+          <include name="bookFlightFromBostonToNewYork"/>
+        </methods>
+      </class> <!-- com.blazedemo.tests.TC03FlightBooking -->
+      <class name="com.blazedemo.tests.TC02SearchFligthWtihValidCities">
+        <methods>
+          <include name="BookFlightWithDesiredCities"/>
+        </methods>
+      </class> <!-- com.blazedemo.tests.TC02SearchFligthWtihValidCities -->
+    </classes>
+  </test> <!-- Functional Tests(failed) -->
+  <test thread-count="5" name="Negative Tests(failed)">
+    <groups>
+      <run>
+        <include name="negative"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.blazedemo.tests.TC07SameDepartureAndDestinationCity">
+        <methods>
+          <include name="SameTravelCities"/>
+        </methods>
+      </class> <!-- com.blazedemo.tests.TC07SameDepartureAndDestinationCity -->
+      <class name="com.blazedemo.tests.TC05BlankCreditCard_NegativeTest">
+        <methods>
+          <include name="BookingWitnBlackCreditCard"/>
+        </methods>
+      </class> <!-- com.blazedemo.tests.TC05BlankCreditCard_NegativeTest -->
+      <class name="com.blazedemo.tests.TC06InvalidCreditCradNumber_NegTest">
+        <methods>
+          <include name="BookingWithInvalidCreditCard"/>
+        </methods>
+      </class> <!-- com.blazedemo.tests.TC06InvalidCreditCradNumber_NegTest -->
+    </classes>
+  </test> <!-- Negative Tests(failed) -->
+</suite> <!-- Failed suite [BlazeDemoSuite] -->

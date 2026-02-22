@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="BlazeDemoSuite">
+
+    <!-- 🔹 Run ALL test cases in the package -->
+    <test name="All Tests in com.blazedemo.tests">
+        <packages>
+            <package name="com.blazedemo.tests"/>
+        </packages>
+    </test>
+
+    <!-- 🔹 Run only SMOKE tests -->
+    <test name="Smoke Tests">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="com.blazedemo.tests"/>
+        </packages>
+    </test>
+
+    <!-- 🔹 Run only FUNCTIONAL tests -->
+    <test name="Functional Tests">
+        <groups>
+            <run>
+                <include name="functional"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="com.blazedemo.tests"/>
+        </packages>
+    </test>
+
+    <!-- 🔹 Run only NEGATIVE tests -->
+    <test name="Negative Tests">
+        <groups>
+            <run>
+                <include name="negative"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="com.blazedemo.tests"/>
+        </packages>
+    </test>
+
+</suite>
