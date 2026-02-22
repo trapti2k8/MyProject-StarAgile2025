@@ -1,0 +1,21 @@
+There is an eruption going on at a volcano, lava spewing uncontrollably.
+In the foreground, you see lava heading this way, oozing down like waterfall.
+You see the lava going down the mountain, while the sun was rising, but the clouds of smoke covering it`s beautiful view. 
+
+In the background, you see light shining from houses distant away from the volcano.
+The glow in the lava shine brightly like stars, but yet dangerously harmful for us.
+Each drop of lava looks like fireworks, shining in it`s natural way.
+
+But when you look closely, it looks like there are two volcanos errupting
+Near the foreground it looks like there is one volcano, but actually, there is two volcanos in view.
+If you picture a mountain on the right side, which either could be a mountain or an other volcano.
+
+Assignments link for cypress 
+
+
+https://the-internet.herokuapp.com/checkboxes
+https://www.freshworks.com/
+
+
+tests\Tc01_FirstTest.spec.js
+https://tools.codekru.com/test-case-generator
