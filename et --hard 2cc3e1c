@@ -1,0 +1,43 @@
+[33mcommit f223a9cbdbcf7258c0a2c3cbb52909796a919d2f[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m, [m[1;31morigin/master[m[33m)[m
+Merge: d00b7db 2cc3e1c
+Author: Trapi Vashistha <trapti2k8@gmail.com>
+Date:   Sun Feb 22 11:27:28 2026 +0100
+
+    Merge branch 'master' of github.com:trapti2k8/Automation2025DevOps
+
+[33mcommit d00b7dbe04a1edbbe25d83e4c1eb0c8574dc103b[m
+Author: Trapi Vashistha <trapti2k8@gmail.com>
+Date:   Sun Feb 22 11:24:33 2026 +0100
+
+    Initial commit
+
+[33mcommit 2cc3e1c9dcc28e45e8409e511e0a11d9a2493c49[m
+Merge: 4505cec e7396e1
+Author: Trapi Vashistha <trapti2k8@gmail.com>
+Date:   Tue Jan 27 11:04:02 2026 +0100
+
+    conflict resolved
+
+[33mcommit 4505cecbe898e511f0544cd44471f2ef78f2d5f7[m
+Author: Trapi Vashistha <trapti2k8@gmail.com>
+Date:   Mon Jan 26 21:15:45 2026 +0100
+
+    Changes are made by master
+
+[33mcommit e7396e1af197aa9b25ad6a571220c388b9ffc3a3[m
+Author: Trapi Vashistha <trapti2k8@gmail.com>
+Date:   Mon Jan 26 21:10:36 2026 +0100
+
+    Changes are commited from tester1
+
+[33mcommit 21ef3f04ea1231a27fa4756eb3b964b16251c8a9[m
+Author: Trapi Vashistha <trapti2k8@gmail.com>
+Date:   Mon Jan 26 20:38:06 2026 +0100
+
+    Demo 1 commit for this project
+
+[33mcommit 9913b248634adf62db0b507c70e6f93eab6c3665[m
+Author: Trapi Vashistha <trapti2k8@gmail.com>
+Date:   Fri Jan 23 11:56:23 2026 +0100
+
+    first commit for this project
